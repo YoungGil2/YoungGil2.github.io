@@ -24,6 +24,7 @@ sitemap:
 - [Jekyll 블로그에 Hydejack 테마 적용하기: 나만의 블로그 꾸미기]
 - [프론트엔드 개발자 VSCode 익스텐션 정리]
 - [FSD 아키텍처 실무 적용기: Next.js 프로젝트에 도입한 이유와 달라진 것들]
+- [프론트엔드 개발자가 알아야 할 테스트 종류 정리 (단위/통합/E2E)]
 
 [API, SDK 란?]: ./2023-08-04-api-sdk/
 [팀 KPT 회고 방법론 도입]: ./2024-07-13-kpt/
@@ -34,6 +35,7 @@ sitemap:
 [Jekyll 블로그에 Hydejack 테마 적용하기: 나만의 블로그 꾸미기]: ./2026-06-05-jekyll-hydejack-theme/
 [프론트엔드 개발자 VSCode 익스텐션 정리]: ./2026-05-26-vscode-extensions/
 [FSD 아키텍처 실무 적용기: Next.js 프로젝트에 도입한 이유와 달라진 것들]: ./2026-06-02-fsd-architecture/
+[프론트엔드 개발자가 알아야 할 테스트 종류 정리 (단위/통합/E2E)]: ./2026-12-03-frontend-testing-types/
 
 ## 자격증
 
